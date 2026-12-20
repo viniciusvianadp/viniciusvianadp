@@ -1,6 +1,6 @@
 # Hi, I’m Vinícius Viana
 
-I work at the intersection of reverse engineering, machine learning, and cryptography. For my Computer Engineering capstone at the University of São Paulo’s Polytechnic School, I built **PQMap** to answer a question that comes up when planning a post-quantum migration.
+My studies are at the intersection of reverse engineering, machine learning, and cryptography. For my Computer Engineering thesis within the scope of my dual degree at the University of São Paulo’s Polytechnic School and UCLouvain, I built **PQMap** to answer a question that comes up when planning a post-quantum migration.
 
 ## PQMap
 
